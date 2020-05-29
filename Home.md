@@ -31,6 +31,6 @@ The file format is a variation of the TEI xml format with error annotations cont
   <w>tónlist</w>  
   <c>,</c>  
   <w>góður</w>   
-  <w>félagsskapur</w>```    
+  <w>félagsskapur</w>`    
 
 Here á revision contains an original version of the text as well as a corrected version. 
