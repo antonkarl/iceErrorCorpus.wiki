@@ -5,8 +5,8 @@ The Icelandic Error Corpus contains a number of texts that have been annotated f
 Each text is stored as an xml-file and the texts are split into directories by genre. There is one directory for student essays and another one for online news. 
 
 Amount of material:
-* X student essays with X revision spans and X error codes.
-* Y stories from online news with Y revision spans and Y error codes.
+* 176 student essays with 5024 revision spans and 6046 error codes.
+* 737 stories from online news with 2429 revision spans and 2900 error codes.
 
 A revision span represents one or more words which have been changed.
 
