@@ -8,7 +8,7 @@ Amount of material:
 * 176 student essays with 5024 revision spans and 6046 error codes.
 * 737 stories from online news with 2429 revision spans and 2900 error codes.
 
-A revision span represents one or more words which have been changed.
+A revision span represents one or more words which have been changed. One error code can be related to one or more revisions spans in some cases and a single revision span can also be tagged with more than one error code in some cases.
 
 # File format
 
