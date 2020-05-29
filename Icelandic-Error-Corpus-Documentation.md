@@ -6,6 +6,27 @@ Each text is stored as an xml-file and the texts are split into directories by g
 
 # File format
 
-ss
+The file format is a variation of the TEI xml format with error annotations contained in revision tags:
+
+`<s n="26">
+  <w>Örfá</w>
+  <w>dæmi</w>
+  <w>sem</w>
+  <w>veita</w>
+  <w>mér</w>
+  <w>hamingju</w>
+  <revision id="20">
+    <original><w>er</w></original>
+    <corrected><w>eru</w></corrected>
+      <errors>
+        <error xtype="agreement" eid="0" />
+      </errors>
+  </revision>
+  <w>tónlist</w>
+  <c>,</c>
+  <w>góður</w>
+  <w>félagsskapur</w>`
+
+Here á revision contains an original version of the text as well as a corrected version. 
 
 
