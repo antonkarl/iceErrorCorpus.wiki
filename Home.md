@@ -5,7 +5,7 @@ The Icelandic Error Corpus contains a number of texts that have been annotated f
 Each text is stored as an xml-file and the texts are split into directories by genre. There is one directory for student essays and another one for online news. 
 
 Amount of material:
-* X essays with X revision spans and X error codes.
+* X student essays with X revision spans and X error codes.
 * Y stories from online news with Y revision spans and Y error codes.
 
 # File format
