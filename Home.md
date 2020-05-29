@@ -8,7 +8,7 @@ Each text is stored as an xml-file and the texts are split into directories by g
 
 The file format is a variation of the TEI xml format with error annotations contained in revision tags:
 
-`<s n="26"><br>  
+```<s n="26"><br>  
   <w>Örfá</w><br>  
   <w>dæmi</w><br>  
   <w>sem</w>  
@@ -25,6 +25,6 @@ The file format is a variation of the TEI xml format with error annotations cont
   <w>tónlist</w>  
   <c>,</c>  
   <w>góður</w>   
-  <w>félagsskapur</w>`    
+  <w>félagsskapur</w>```    
 
 Here á revision contains an original version of the text as well as a corrected version. 
