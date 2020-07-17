@@ -6,8 +6,8 @@ Each text is stored as an xml-file and the texts are split into directories by g
 
 Amount of material:
 * 176 student essays with 5024 revision spans and 6046 error codes.
-* 2446 stories from online news with 4486 revision spans and 5353 error codes.
-* 391 Wikipedia articles with 4591 revision spans and 6127 error codes.
+* 2521 stories from online news with 11291 revision spans and 13629 error codes.
+* 611 Wikipedia articles with 9304 revision spans and 12488 error codes.
 
 A revision span represents one or more words which have been changed. One error code can be related to one or more revisions spans in some cases and a single revision span can also be tagged with more than one error code in some cases.
 
