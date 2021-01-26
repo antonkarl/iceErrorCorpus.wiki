@@ -14,9 +14,9 @@ A revision span represents one or more words which have been changed. One error 
 A test corpus is also included. It contains a part of the Icelandic Error Corpus but is separate to it, 367 texts in total.
 
 Amount of material:
-* 18 essays with 646 revision spans and 800 error codes.
-* 267 stories from online news 1346 revision spans and 1661 error codes.
-* 82 Wikipedia articles with 1381 revision spans and 1957 error codes.
+* 18 essays with 649 revision spans and 804 error codes.
+* 267 stories from online news 1332 revision spans and 1644 error codes.
+* 82 Wikipedia articles with 1375 revision spans and 1945 error codes.
 
 
 # File format
